@@ -12,14 +12,14 @@ export default function PodcastView() {
 
   if (loading) {
     return (
-      <div className="p-6 flex items-center justify-center min-h-[200px]">
+      <div className="p-6 sm:p-8 flex items-center justify-center min-h-[200px]">
         <div className="animate-spin rounded-full h-8 w-8 border-2 border-purple-500 border-t-transparent" />
       </div>
     )
   }
 
   return (
-    <div className="p-4 pb-8">
+    <div className="p-4 sm:px-6 sm:py-6 pb-20">
       <h1 className="text-xl font-bold text-gray-900 mb-4">Podcast</h1>
       {podcasts.length === 0 ? (
         <div className="text-center py-12 text-gray-500">

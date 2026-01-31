@@ -61,7 +61,7 @@ export default function PremiumView() {
 
   if (isPremium) {
     return (
-      <div className="p-4 pb-8">
+      <div className="p-4 sm:px-6 sm:py-6 pb-20">
         <h1 className="text-xl font-bold text-gray-900 mb-4">Premium</h1>
         <div className="rounded-xl bg-white border border-gray-200 p-4 mb-4">
           <div className="flex items-center gap-3">
@@ -109,7 +109,7 @@ export default function PremiumView() {
   }
 
   return (
-    <div className="p-4 pb-8 max-w-lg mx-auto">
+    <div className="p-4 sm:px-6 sm:py-6 pb-20 max-w-lg mx-auto">
       <h1 className="text-xl font-bold text-gray-900 mb-1">Premium</h1>
       <p className="text-xs font-medium text-gray-500 uppercase mb-6">Premium</p>
       <h2 className="text-2xl font-bold text-gray-900 mb-2">Unlock the full experience</h2>

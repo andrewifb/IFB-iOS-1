@@ -12,7 +12,7 @@ function RequireAuth({ children }: { children: React.ReactNode }) {
   const { isLoggedIn, isLoading } = useAuth()
   if (isLoading) {
     return (
-      <div className="min-h-screen flex items-center justify-center bg-gray-50">
+      <div className="min-h-screen flex items-center justify-center bg-gray-100">
         <div className="animate-spin rounded-full h-10 w-10 border-2 border-purple-500 border-t-transparent" />
       </div>
     )

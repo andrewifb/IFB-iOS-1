@@ -29,8 +29,8 @@ export default function LoginView() {
   }
 
   return (
-    <div className="min-h-screen flex flex-col items-center justify-center bg-gray-50 px-8 py-8">
-      <div className="w-full max-w-sm flex flex-col items-center gap-6">
+    <div className="min-h-screen flex flex-col items-center justify-center bg-gray-100 px-4 sm:px-8 py-8">
+      <div className="w-full max-w-sm flex flex-col items-center gap-6 mx-auto">
         <div className="w-20 h-20 rounded-2xl bg-purple-100 flex items-center justify-center text-3xl">🎵</div>
         <h1 className="text-2xl font-bold text-gray-900">Welcome</h1>
         <div className="w-full flex flex-col gap-3">
